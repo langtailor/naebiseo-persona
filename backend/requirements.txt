@@ -1,0 +1,8 @@
+# naebiseo/backend/requirements.txt 와 같은 버전을 사용한다.
+fastapi==0.136.1
+uvicorn==0.47.0
+python-dotenv==1.2.2
+pydantic
+
+# 만세력 데이터를 다시 받을 때만 필요 (adapter/outbound/repositories/kasi_lunar_calendar_repository.py)
+requests
